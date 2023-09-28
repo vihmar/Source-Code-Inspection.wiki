@@ -20,8 +20,8 @@
 ***
 
 * [**Especificação - CSU001**](https://github.com/vihmar/Source-Code-Inspection/wiki/Especifica%C3%A7%C3%A3o-CSU001-%E2%80%90-Inserir-Dinheiro)
-* [**Especificação - CSU001**](https://github.com/vihmar/Source-Code-Inspection/wiki/Especifica%C3%A7%C3%A3o-CSU002-%E2%80%90-Solicitar-bilhete)
-* [**Especificação - CSU001**](https://github.com/vihmar/Source-Code-Inspection/wiki/Especifica%C3%A7%C3%A3o-CSU003-%E2%80%90-Solicitar-Troco)
+* [**Especificação - CSU002**](https://github.com/vihmar/Source-Code-Inspection/wiki/Especifica%C3%A7%C3%A3o-CSU002-%E2%80%90-Solicitar-bilhete)
+* [**Especificação - CSU003**](https://github.com/vihmar/Source-Code-Inspection/wiki/Especifica%C3%A7%C3%A3o-CSU003-%E2%80%90-Solicitar-Troco)
 
 ***
 
