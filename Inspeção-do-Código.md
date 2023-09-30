@@ -10,3 +10,5 @@
 | Troco                    |  O laço de repetição encontrado no "next()" está com "i++", tornando-o infinito                                   | Dados       | Alto     |
 | Troco                    | Não há necessidade de uso de while no construtor, tendo em vista que é possível calcular de maneira mais eficiente                                      | Desempenho  | Baixo    |
 | TicketMachine            | O getTroco está retornando null, ou seja, não está devolvendo o troco ao cliente  | Comissão    | Alto     |
+| SaldoInsuficienteExeception                    | O Exeception está vazio.                                      | Omissão | Baixo    |
+| PapelMoedaExeception | O Exeception está vazio.  | Omissão    | Baixo     |
